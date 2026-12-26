@@ -17,3 +17,7 @@ This workspace is prepared for ROS 2 development.
 ```
 Configuration files will be placed here.
 ```
+
+```
+<img width="808" height="183" alt="tree-output" src="https://github.com/user-attachments/assets/3996f97f-c0bf-4445-8a42-055b510d88ba" />
+```
